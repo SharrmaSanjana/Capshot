@@ -1,0 +1,6 @@
+pyautogui
+pyperclip
+PyGetWindow
+Pillow
+keyboard
+pyinstaller
